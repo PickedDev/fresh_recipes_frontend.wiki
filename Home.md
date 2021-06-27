@@ -1,1 +1,1 @@
-<h1>Docs: https://docs.google.com/document/d/1hgAgfzKHo_nhu__Wo4ngelVfzQ0j5A3-VdQBeF90llg/edit?usp=sharing</h1>
+<h1>Docs: <a href='https://docs.google.com/document/d/1hgAgfzKHo_nhu__Wo4ngelVfzQ0j5A3-VdQBeF90llg/edit?usp=sharing'>main info</h1>
